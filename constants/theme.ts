@@ -1,53 +1,86 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
+export const COLORS = {
+  primary: "#FF6B35", // Vibrant Orange
+  primaryDark: "#E85D2A",
+  secondary: "#2EC4B6", 
+  background: "#FFFFFF", 
+  surface: "#FFFFFF",
+  text: "#1E1E1E", // Darker text for readability
+  textSecondary: "#717171", 
+  border: "#EEEEEE",
+  error: "#FF4D4D",
+  success: "#4CAF50",
+  warning: "#FFC107",
+  white: "#FFFFFF",
+  black: "#000000",
+  facebook: "#1877F2",
+  google: "#DB4437",
 
-import { Platform } from 'react-native';
+  // Specific UI
+  inputBackground: "#F9F9F9",
+  placeholder: "#A0A0A0",
+  orangeLight: "#FFF0EA",
+};
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+export const SPACING = {
+  xs: 4,
+  s: 8,
+  m: 16,
+  l: 24,
+  xl: 32,
+  xxl: 48,
+};
 
-export const Colors = {
-  light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+export const FONT_SIZE = {
+  xs: 12,
+  s: 14,
+  m: 16,
+  l: 20,
+  xl: 24,
+  xxl: 32,
+  xxxl: 40,
+};
+
+export const FONT_WEIGHT = {
+  regular: "400",
+  medium: "500",
+  bold: "700",
+  black: "900",
+};
+
+export const SHADOWS = {
+  small: {
+    shadowColor: "#000",
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.05,
+    shadowRadius: 3.84,
+    elevation: 2,
   },
-  dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+  medium: {
+    shadowColor: "#000",
+    shadowOffset: {
+      width: 0,
+      height: 5,
+    },
+    shadowOpacity: 0.1,
+    shadowRadius: 6.27,
+    elevation: 5,
+  },
+  large: {
+    shadowColor: "#000",
+    shadowOffset: {
+      width: 0,
+      height: 9,
+    },
+    shadowOpacity: 0.15,
+    shadowRadius: 10,
+    elevation: 10,
   },
 };
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+export const LAYOUT = {
+  radius: 16,
+  containerPadding: 20,
+};

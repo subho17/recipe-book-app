@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "recipe-book-app",
-    "slug": "recipe-book-app",
+    "name": "FoodPlus Recipe App",
+    "slug": "foodplus-recipe-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
